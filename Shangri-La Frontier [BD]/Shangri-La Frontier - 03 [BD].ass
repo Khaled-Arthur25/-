@@ -10,12 +10,10 @@ PlayResY: 1080
 
 [Aegisub Project Garbage]
 Last Style Storage: Default
-Audio File: Shangri-La Frontier - S01E03 (BD 1080p AV1) [MiniVodes].mkv
-Video File: Shangri-La Frontier - S01E03 (BD 1080p AV1) [MiniVodes].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 278
+Scroll Position: 276
 Active Line: 279
 Video Position: 17676
 
@@ -280,7 +278,7 @@ Dialogue: 20,0:21:33.13,0:21:35.41,Main,Vysache,0,0,0,,‫ثمة واحدٌ من
 Dialogue: 20,0:21:42.61,0:21:43.71,Main,Vysache,0,0,0,,‫أخبرني...
 Dialogue: 20,0:21:44.00,0:21:47.82,Main,Vysache,0,0,0,,‫أتمنحني قليلًا من وقتكَ؟
 Dialogue: 20,0:21:55.43,0:21:58.30,Main,Vysache,0,0,0,,‫أنا زعيم رابيتوزا.
-Dialogue: 20,0:21:58.60,0:22:00.99,Main,Vysache,0,0,0,,‫وأُدعى فايساش.
+Dialogue: 20,0:21:58.60,0:22:00.99,Main,Vysache,0,0,0,,‫وأُدعى فاش.
 Dialogue: 20,0:23:43.63,0:23:47.13,Main,Kids,0,0,0,,‫مسرح شانفرو...
 Dialogue: 20,0:23:47.48,0:23:48.68,Main,Emul,0,0,0,,‫المصغّر!
 Dialogue: 20,0:23:52.53,0:23:56.09,Main,Rei,0,0,0,,‫هذه اللعبة صعبةٌ عليّ للغاية.
