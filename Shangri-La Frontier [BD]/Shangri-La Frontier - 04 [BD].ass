@@ -12,9 +12,9 @@ PlayResY: 1080
 Last Style Storage: Default
 Video AR Mode: 4
 Video AR Value: 1.777778
-Scroll Position: 333
+Scroll Position: 336
 Active Line: 337
-Video Position: 34127
+Video Position: 33864
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -29,12 +29,12 @@ Style: Note,Hacen Tehran,75,&H00FFFFFF,&H000000FF,&H58494949,&H64101010,0,0,0,0,
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 50,0:00:02.93,0:00:06.72,Main,Narrator,0,0,0,,‫يزخر هذا العالم بألعابٍ ‫لا تُعدّ ولا تُحصى،
-Dialogue: 50,0:00:07.98,0:00:12.22,Main,Narrator,0,0,0,,‫غير أن سوادها الأعظم ‫يظهر ثم يطويه النسيان.
+Dialogue: 50,0:00:07.98,0:00:12.22,Main,Narrator,0,0,0,,‫غير أن غالبيتها الساحقة ‫تظهر وتطويها ظلمات النسيان.
 Dialogue: 50,0:00:13.57,0:00:16.41,Main,Narrator,0,0,0,,‫أما أعظم الألعاب قاطبةً...
-Dialogue: 50,0:00:16.41,0:00:21.69,Main,Narrator,0,0,0,,‫فهي لعبة الواقع الافتراضي كاملة الانغماس التي ‫تجاوز لاعبوها ثلاثين مليونًا حول العالم...
+Dialogue: 50,0:00:16.41,0:00:21.69,Main,Narrator,0,0,0,,‫فهي لعبة الواقع الافتراضي فائقة الاندماج، التي ‫تجاوز لاعبوها ثلاثين مليونًا حول العالم...
 Dialogue: 50,0:00:21.69,0:00:26.34,Main,Narrator,0,0,0,,‫"شانغريلا فرونتير"، الجديرة عن استحقاقٍ ‫بلقب "اللعبة الأسطورية".
 Dialogue: 50,0:00:27.82,0:00:31.92,Main,Narrator,0,0,0,,‫وها هو هيزوتومي راكورو، أحد عشّاق الألعاب الرديئة،
-Dialogue: 50,0:00:31.92,0:00:35.10,Main,Narrator,0,0,0,,‫يخوض غمار اللعبة الأسطورية ‫"شانغريلا فرونتير".
+Dialogue: 50,0:00:31.92,0:00:35.10,Main,Narrator,0,0,0,,‫يخوض غمار اللعبة الأسطورية، ‫"شانغريلا فرونتير".
 Dialogue: 50,0:00:35.93,0:00:40.50,Main,Narrator,0,0,0,,‫فأيّ مغامراتٍ تنتظره هناك يا ترى؟
 Dialogue: 50,0:02:28.14,0:02:29.34,Main,Mana,0,0,0,,‫أمتجهةٌ إلى الدوجو؟
 Dialogue: 50,0:02:29.62,0:02:31.33,Main,Rei,0,0,0,,‫أ-أجل!
