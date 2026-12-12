@@ -10,12 +10,10 @@ PlayResY: 1080
 
 [Aegisub Project Garbage]
 Last Style Storage: Default
-Audio File: Shangri-La Frontier - S01E05 (BD 1080p AV1) [MiniVodes].mkv
-Video File: Shangri-La Frontier - S01E05 (BD 1080p AV1) [MiniVodes].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Scroll Position: 347
-Active Line: 348
+Scroll Position: 281
+Active Line: 300
 Video Position: 38280
 
 [V4+ Styles]
@@ -330,8 +328,8 @@ Dialogue: 50,0:21:24.61,0:21:27.97,Main,Pencilgon,0,0,0,,‫يجدر بالجم�
 Dialogue: 50,0:21:30.39,0:21:32.72,Main,Pencilgon,0,0,0,,‫أيها الفارس الثوري سانراكو-كن.
 Dialogue: 50,0:21:40.10,0:21:42.70,Main,Sunraku,0,0,0,,‫أظهرتِ وجهكِ أخيرًا يا فارسة القلم!
 Dialogue: 50,0:21:43.02,0:21:44.13,Main,Pencilgon,0,0,0,,...مهلًا
-Dialogue: 50,0:21:44.13,0:21:46.16,Main,Pencilgon,0,0,0,,‫لا تخاطب حسناءَ فاتنةً مثلي...
-Dialogue: 50,0:21:46.82,0:21:49.70,Main,Pencilgon,0,0,0,,‫وكأنها وحشٌ مزعجٌ ما.
+Dialogue: 50,0:21:44.13,0:21:46.16,Main,Pencilgon,0,0,0,,‫لا تخاطب حسناء فاتنةً مثلي...
+Dialogue: 50,0:21:46.82,0:21:49.70,Main,Pencilgon,0,0,0,,‫وكأنها وحشٌ مزعجٌ عابر.
 Dialogue: 50,0:21:51.23,0:21:52.53,Main,Pencilgon,0,0,0,,‫وفوق ذلك...
 Dialogue: 50,0:21:55.09,0:21:58.32,Main,Pencilgon,0,0,0,,‫في شانفرو، لستُ فارسة القلم.
 Dialogue: 50,0:21:58.88,0:22:02.88,Main,Pencilgon,0,0,0,,‫بل نادني آرثر بنسيلغون.
