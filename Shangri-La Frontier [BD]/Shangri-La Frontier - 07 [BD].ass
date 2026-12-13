@@ -10,8 +10,6 @@ PlayResY: 1080
 
 [Aegisub Project Garbage]
 Last Style Storage: Default
-Audio File: Shangri-La Frontier - S01E07 (BD 1080p AV1) [MiniVodes].mkv
-Video File: Shangri-La Frontier - S01E07 (BD 1080p AV1) [MiniVodes].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
@@ -285,7 +283,7 @@ Dialogue: 50,0:18:27.40,0:18:31.14,Main,Sunraku,0,0,0,,‫أراهن أن هزي
 Dialogue: 50,0:18:31.38,0:18:33.13,Main,Sunraku,0,0,0,,‫إذن يا أنيكي...
 Dialogue: 50,0:18:33.67,0:18:36.12,Main,Sunraku,0,0,0,,‫هل الوحش الأخير...
 Dialogue: 50,0:18:36.32,0:18:41.63,Main,Vysache,0,0,0,,‫ارتأيتُ أن أجعل خصمكَ العاشر ‫وحشًا اصطدتُه بنفسي.
-Dialogue: 50,0:18:41.96,0:18:43.75,Main,Vysache,0,0,0,,‫لذا خرجتُ في نزهةٍ قصيرةٍ لأجله.
+Dialogue: 50,0:18:41.96,0:18:43.75,Main,Vysache,0,0,0,,‫وخرجتُ في نزهةٍ قصيرةٍ لأجله.
 Dialogue: 50,0:19:01.41,0:19:04.69,Main,Sunraku,0,0,0,,‫بشريٌّ؟ لا أظن ذلك...
 Dialogue: 50,0:19:05.48,0:19:07.04,Main,Sunraku,0,0,0,,‫أهو من فئة السحرة؟
 Dialogue: 50,0:19:07.41,0:19:10.35,Main,Vysache,0,0,0,,‫أحد أولئك الحمقى منذ ‫زمنٍ سحيقٍ للغاية...
