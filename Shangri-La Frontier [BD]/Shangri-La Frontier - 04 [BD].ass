@@ -12,9 +12,10 @@ PlayResY: 1080
 Last Style Storage: Default
 Video AR Mode: 4
 Video AR Value: 1.777778
+Video Zoom Percent: 0.500000
 Scroll Position: 336
 Active Line: 337
-Video Position: 33864
+Video Position: 14912
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -142,7 +143,7 @@ Dialogue: 50,0:08:40.85,0:08:45.04,Main,Rakuro,0,0,0,,‫لم يعثر أحدٌ 
 Dialogue: 50,0:08:45.79,0:08:49.27,Main,Rakuro,0,0,0,,‫سيناريو فريدٌ لا أعرفه سواي.
 Dialogue: 50,0:08:49.27,0:08:50.68,Main,Rakuro,0,0,0,,‫يا للإثارة!
 Dialogue: 50,0:08:52.12,0:08:54.11,Main,Rakuro,0,0,0,,‫يا إلهي، حان وقت موعدي.
-Dialogue: 50,0:08:58.73,0:09:02.47,Main,Rakuro,0,0,0,,‫كاتسو الأحمق! ‫لِمَ اضطررنا للقاء في "بيرب" تحديدًا؟
+Dialogue: 50,0:08:58.73,0:09:02.47,Main,Rakuro,0,0,0,,‫كاتزو الأحمق! ‫لِمَ اضطررنا للقاء في "بيرب" تحديدًا؟
 Dialogue: 50,0:09:03.12,0:09:04.73,Main,Rakuro,0,0,0,,‫مضى دهرٌ منذ آخر مرة لعبتُها.
 Dialogue: 50,0:09:05.30,0:09:07.41,Main,Narrator,0,0,0,,‫"بيرسيرك أونلاين باشون"،
 Dialogue: 50,0:09:07.41,0:09:08.90,Main,Narrator,0,0,0,,‫المعروفة اختصارًا بـ"بي أون بي"،
@@ -167,7 +168,7 @@ Dialogue: 50,0:10:06.75,0:10:11.38,Main,Modor Katzo,0,0,0,,‫إنها حركة�
 Dialogue: 50,0:10:11.38,0:10:14.13,Main,Modor Katzo,0,0,0,,‫هجوم المجسات المحظور!
 Dialogue: 50,0:10:14.31,0:10:17.43,Main,Sunraku,0,0,0,,‫طوّرتَ ثغرةً برمجيةً جديدةً؟
 Dialogue: 50,0:10:17.43,0:10:20.87,Main,Sunraku,0,0,0,,‫كيف غدا مجنونٌ مثلكَ ‫لاعبًا محترفًا...
-Dialogue: 50,0:10:20.87,0:10:22.09,Main,Sunraku,0,0,0,,‫يا مودور كاتسو؟
+Dialogue: 50,0:10:20.87,0:10:22.09,Main,Sunraku,0,0,0,,‫يا مودور كاتزو؟
 Dialogue: 50,0:10:23.83,0:10:25.26,Main,Sunraku,0,0,0,,‫قبضة السحب السريع!
 Dialogue: 50,0:10:25.59,0:10:26.41,Main,Modor Katzo,0,0,0,,‫ماذا؟!
 Dialogue: 50,0:10:32.24,0:10:34.88,Main,Modor Katzo,0,0,0,,‫أستخدم توقيتًا متأخرًا، ‫ومع ذلك تصدّ ضرباتي؟!
@@ -177,7 +178,7 @@ Dialogue: 50,0:10:40.48,0:10:42.43,Main,Sunraku,0,0,0,,‫نظريًا، ما د
 Dialogue: 50,0:10:42.43,0:10:44.91,Main,Sunraku,0,0,0,,‫فبوسعكَ صدّ حتى الهجمات القاتلة ‫الفورية للزعماء دون خدش.
 Dialogue: 50,0:10:44.91,0:10:47.11,Main,Sunraku,0,0,0,,‫سأخترق كل ضرباتكَ!
 Dialogue: 50,0:10:51.64,0:10:52.26,Main,Mob A,0,0,0,,!عجبًا
-Dialogue: 50,0:10:52.26,0:10:54.07,Main,Mob A,0,0,0,,‫ مودور كاتسو يتقاتل!
+Dialogue: 50,0:10:52.26,0:10:54.07,Main,Mob A,0,0,0,,‫ مودور كاتزو يتقاتل!
 Dialogue: 50,0:10:55.08,0:10:57.43,Main,Mob B,0,0,0,,‫مهلًا، أليس ذلك سانراكو؟!
 Dialogue: 50,0:10:57.43,0:10:58.51,Main,Mob A,0,0,0,,‫أحقًا؟
 Dialogue: 50,0:10:58.51,0:11:00.41,Main,Narrator,0,0,0,,‫ورغم أنها تُعدّ لعبةً رديئة،
@@ -190,7 +191,7 @@ Dialogue: 50,0:11:14.15,0:11:15.45,Main,Modor Katzo,0,0,0,,‫رائع!
 Dialogue: 50,0:11:17.20,0:11:21.20,Main,Sunraku,0,0,0,,‫أكانت رسوم الأثر الباقي للقبضة ‫جزءًا من نطاق الإصابة؟!
 Dialogue: 50,0:11:21.65,0:11:22.71,Top,VO,0,0,0,,‫خسرتَ!
 Dialogue: 50,0:11:24.19,0:11:28.19,Main,Sunraku,0,0,0,,‫مع ذلك، لم أقاتل مؤخرًا سوى شخصياتٍ غير قابلةٍ للعب،
-Dialogue: 50,0:11:28.49,0:11:31.94,Main,Sunraku,0,0,0,,.لذا أنا راضٍ بهذا القتال في لعبة رديئة ضدك يا كاتسو
+Dialogue: 50,0:11:28.49,0:11:31.94,Main,Sunraku,0,0,0,,.لذا أنا راضٍ بهذا القتال في لعبة رديئة ضدك يا كاتزو
 Dialogue: 50,0:11:32.52,0:11:35.92,Main,Modor Katzo,0,0,0,,‫حين راسلتَني لتخبرني ‫بأنكَ تخوض غمار شانفرو،
 Dialogue: 50,0:11:35.92,0:11:38.70,Main,Modor Katzo,0,0,0,,‫ظننتُها دعابةً سمجةً، لكن يبدو أن الأمر حقيقي.
 Dialogue: 50,0:11:39.08,0:11:42.68,Main,Sunraku,0,0,0,,‫ولا أخجل من الاعتراف، ‫إنني منغمسٌ فيها بشدة.
