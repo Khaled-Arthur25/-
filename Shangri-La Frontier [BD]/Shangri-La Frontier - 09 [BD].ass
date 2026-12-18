@@ -10,14 +10,11 @@ PlayResY: 1080
 
 [Aegisub Project Garbage]
 Last Style Storage: Default
-Audio File: Shangri-La Frontier - S01E09 (BD 1080p AV1) [MiniVodes].mkv
-Video File: Shangri-La Frontier - S01E09 (BD 1080p AV1) [MiniVodes].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
-Video Zoom Percent: 0.500000
 Scroll Position: 290
 Active Line: 291
-Video Position: 33138
+Video Position: 34076
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -76,7 +73,7 @@ Dialogue: 50,0:03:03.51,0:03:05.91,Main,Pencilgon,0,0,0,,‫إنها مقامر�
 Dialogue: 50,0:03:06.74,0:03:09.32,Main,Pencilgon,0,0,0,,‫سأراهن بكل ما أملك وأنتصر.
 Dialogue: 50,0:03:11.01,0:03:12.85,Main,Pencilgon,0,0,0,,‫لأُواري ذاك الوحش الفريد الثرى،
 Dialogue: 50,0:03:12.85,0:03:15.15,Main,Pencilgon,0,0,0,,‫أحد العمالقة السبعة...
-Dialogue: 50,0:03:16.09,0:03:18.76,Main,Pencilgon,0,0,0,,‫ويزايمون، حارس الضريح.
+Dialogue: 50,0:03:16.09,0:03:18.76,Main,Pencilgon,0,0,0,,‫ويزايمون؛ حارس الضريح.
 Dialogue: 50,0:03:23.25,0:03:25.25,Main,Pencilgon,0,0,0,,‫راقبيني جيدًا يا سيت-تشان.
 Dialogue: 50,0:05:07.17,0:05:08.17,Top,Sunraku,0,0,0,,‫حسنٌ، حسمتُ أمري.
 Dialogue: 50,0:05:08.47,0:05:11.07,Top,Sunraku,0,0,0,,‫سنقصد مغارة الغابة ‫الموشورية أولًا.
@@ -321,5 +318,5 @@ Dialogue: 50,0:23:20.80,0:23:22.90,Main,Narrator,0,0,0,,‫كلّا، بل "إل
 Dialogue: 50,0:23:24.07,0:23:29.54,Main,Narrator,0,0,0,,‫تُضفي عليها أزياؤها الفاتنة ‫هالةً من النقاء والثقة.
 Dialogue: 50,0:23:30.69,0:23:34.57,Main,Narrator,0,0,0,,‫غير أنها حين تلج ‫إلى "شانغريلا فرونتير"...
 Dialogue: 50,0:23:36.34,0:23:38.64,Main,Narrator,0,0,0,,‫تُصبح قاتلة لاعبين.
-Dialogue: 50,0:23:38.92,0:23:41.28,Main,Narrator,0,0,0,,‫لا، بل هذه الهيئة أقرب ‫إلى طبيعتها الحقيقية.
+Dialogue: 50,0:23:38.92,0:23:41.28,Main,Narrator,0,0,0,,‫لا، بل هذه الشخصية أقرب ‫إلى طبيعتها الحقيقية.
 Dialogue: 50,0:23:42.75,0:23:46.25,Main,Pencilgon,0,0,0,,‫حسنٌ إنه يومٌ آخر حافلٌ بالقتل وسفك الدماء.
